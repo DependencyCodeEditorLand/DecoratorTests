@@ -2,7 +2,7 @@
   "dependencies": {
     "@babel/core": "8.0.1",
     "@babel/plugin-proposal-decorators": "8.0.2",
-    "@swc/core": "1.15.43",
+    "@swc/core": "1.15.47",
     "esbuild": "0.28.1",
     "typescript": "7.0.2"
   }
